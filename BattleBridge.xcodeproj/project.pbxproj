@@ -1,0 +1,244 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000014 /* BattleBridgeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000010 /* BattleBridgeApp.swift */; };
+		000000000000000000000015 /* PortugalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000011 /* PortugalView.swift */; };
+		000000000000000000000016 /* BattleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000012 /* BattleView.swift */; };
+		000000000000000000000017 /* ScoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000013 /* ScoreView.swift */; };
+		D505B46730BAB76500CB4144 /* ContentCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = D505B46630BAB76500CB4144 /* ContentCatalog.swift */; };
+		D505B46930BAB78100CB4144 /* KnowledgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D505B46830BAB78100CB4144 /* KnowledgeView.swift */; };
+		D505B46B30BAB7B700CB4144 /* DanceCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D505B46A30BAB7B700CB4144 /* DanceCalendarView.swift */; };
+		D505B46D30BAB7C900CB4144 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D505B46C30BAB7C900CB4144 /* FavoritesView.swift */; };
+		D56C9D4630B96C4900E6F5AE /* Assets 2.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D56C9D4530B96C4900E6F5AE /* Assets 2.xcassets */; };
+		D56C9D4830B96D0700E6F5AE /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D56C9D4730B96D0700E6F5AE /* Models.swift */; };
+		D56C9D4A30B96D3300E6F5AE /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D56C9D4930B96D3300E6F5AE /* HomeView.swift */; };
+		D56C9D4C30B96D7C00E6F5AE /* JournalViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D56C9D4B30B96D7C00E6F5AE /* JournalViews.swift */; };
+		D56C9D4E30B96D9900E6F5AE /* RecordsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D56C9D4D30B96D9900E6F5AE /* RecordsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000005 /* BattleBridge.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = BattleBridge.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000010 /* BattleBridgeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BattleBridgeApp.swift; sourceTree = "<group>"; };
+		000000000000000000000011 /* PortugalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortugalView.swift; sourceTree = "<group>"; };
+		000000000000000000000012 /* BattleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BattleView.swift; sourceTree = "<group>"; };
+		000000000000000000000013 /* ScoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreView.swift; sourceTree = "<group>"; };
+		D505B46630BAB76500CB4144 /* ContentCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentCatalog.swift; sourceTree = "<group>"; };
+		D505B46830BAB78100CB4144 /* KnowledgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeView.swift; sourceTree = "<group>"; };
+		D505B46A30BAB7B700CB4144 /* DanceCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DanceCalendarView.swift; sourceTree = "<group>"; };
+		D505B46C30BAB7C900CB4144 /* FavoritesView.swift */ = {isa = PBXFileReference; path = FavoritesView.swift; sourceTree = "<group>"; };
+		D56C9D4530B96C4900E6F5AE /* Assets 2.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets 2.xcassets"; sourceTree = "<group>"; };
+		D56C9D4730B96D0700E6F5AE /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		D56C9D4930B96D3300E6F5AE /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		D56C9D4B30B96D7C00E6F5AE /* JournalViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalViews.swift; sourceTree = "<group>"; };
+		D56C9D4D30B96D9900E6F5AE /* RecordsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000003 /* BattleBridge */,
+				000000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* BattleBridge */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* BattleBridgeApp.swift */,
+				000000000000000000000011 /* PortugalView.swift */,
+				000000000000000000000012 /* BattleView.swift */,
+				000000000000000000000013 /* ScoreView.swift */,
+				D56C9D4530B96C4900E6F5AE /* Assets 2.xcassets */,
+				D56C9D4730B96D0700E6F5AE /* Models.swift */,
+				D56C9D4930B96D3300E6F5AE /* HomeView.swift */,
+				D56C9D4B30B96D7C00E6F5AE /* JournalViews.swift */,
+				D56C9D4D30B96D9900E6F5AE /* RecordsView.swift */,
+				D505B46630BAB76500CB4144 /* ContentCatalog.swift */,
+				D505B46830BAB78100CB4144 /* KnowledgeView.swift */,
+				D505B46A30BAB7B700CB4144 /* DanceCalendarView.swift */,
+				D505B46C30BAB7C900CB4144 /* FavoritesView.swift */,
+			);
+			path = BattleBridge;
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* BattleBridge.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000006 /* BattleBridge */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000000B /* Build configuration list for PBXNativeTarget "BattleBridge" */;
+			buildPhases = (
+				000000000000000000000007 /* Sources */,
+				000000000000000000000009 /* Frameworks */,
+				000000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BattleBridge;
+			productName = BattleBridge;
+			productReference = 000000000000000000000005 /* BattleBridge.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+			};
+			buildConfigurationList = 00000000000000000000000A /* Build configuration list for PBXProject "BattleBridge" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000006 /* BattleBridge */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D56C9D4630B96C4900E6F5AE /* Assets 2.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000014 /* BattleBridgeApp.swift in Sources */,
+				D56C9D4E30B96D9900E6F5AE /* RecordsView.swift in Sources */,
+				000000000000000000000015 /* PortugalView.swift in Sources */,
+				D505B46B30BAB7B700CB4144 /* DanceCalendarView.swift in Sources */,
+				D505B46730BAB76500CB4144 /* ContentCatalog.swift in Sources */,
+				000000000000000000000016 /* BattleView.swift in Sources */,
+				D56C9D4A30B96D3300E6F5AE /* HomeView.swift in Sources */,
+				000000000000000000000017 /* ScoreView.swift in Sources */,
+				D505B46D30BAB7C900CB4144 /* FavoritesView.swift in Sources */,
+				D505B46930BAB78100CB4144 /* KnowledgeView.swift in Sources */,
+				D56C9D4C30B96D7C00E6F5AE /* JournalViews.swift in Sources */,
+				D56C9D4830B96D0700E6F5AE /* Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		00000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BattleBridge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		00000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BattleBridge;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000000A /* Build configuration list for PBXProject "BattleBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000C /* Debug */,
+				00000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000B /* Build configuration list for PBXNativeTarget "BattleBridge" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000E /* Debug */,
+				00000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
